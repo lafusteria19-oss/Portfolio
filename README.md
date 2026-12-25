@@ -12,7 +12,7 @@ python3 -m http.server 8000
 Abrir http://localhost:8000. El sitio funciona bajo subruta y con navegación por archivos relativos.
 
 ## Editar
-El contenido bilingüe y las páginas de proyecto se generan con `python3 build.py`. Los estilos están en `assets/style.css`, y el reproductor en `assets/video.js`. Los CV se regeneran con `python3 build_cv.py` (requiere ReportLab). Los documentos de proyecto y sus ilustraciones son material del propietario preparado con asistencia de IA; se debe revisar autorización y privacidad antes de publicar. Las tipografías Inter y Manrope se incluyen con sus licencias OFL.
+El contenido bilingüe y las páginas de proyecto se generan con `python3 build.py`. Los estilos están en `assets/style.css`, y el reproductor en `assets/video.js`. Los CV públicos (`assets/CV_ES.pdf` y `assets/CV_EN.pdf`) son las versiones profesionales con fotografía, aprobadas el 25/12/2026. Para actualizarlos, sustituir únicamente estos PDF por las versiones aprobadas; no regenerarlos con el script histórico `build_cv.py`, que produciría los CV anteriores. Los documentos de proyecto y sus ilustraciones son material del propietario preparado con asistencia de IA; se debe revisar autorización y privacidad antes de publicar. Las tipografías Inter y Manrope se incluyen con sus licencias OFL.
 
 ## Publicación y mantenimiento
 - Revisar texto ES/EN y confirmar que las demostraciones no muestran datos de clientes y tienen permiso de inserción.
